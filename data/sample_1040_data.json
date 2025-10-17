@@ -1,0 +1,14 @@
+{
+  "taxpayer": {
+    "first_name": "JOHN M",
+    "last_name": "DOE",
+    "ssn": "987-65-4321",
+    "address": {
+      "street": "123 Main Street, Apt 4B",
+      "city": "ANYTOWN",
+      "state": "CA",
+      "zip": "12345"
+    }
+  },
+  "filing_status_single": true
+}

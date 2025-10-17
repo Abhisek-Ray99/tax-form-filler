@@ -1,0 +1,23 @@
+{
+  "employer": {
+    "ein": "12-3456789",
+    "name": "ANYCORP USA INC.",
+    "address": "123 BUSINESS ROAD\nSUITE 400\nBUSINESS CITY, BS 54321",
+    "state_id": "987654321"
+  },
+  "employee": {
+    "ssn": "555-00-1234",
+    "name": "JOHN M DOE",
+    "address": "456 HOME STREET\nANYTOWN, AT 12345"
+  },
+  "tax_info": {
+    "wages": "65000.00",
+    "federal_tax_withheld": "7200.50",
+    "ss_wages": "65000.00",
+    "ss_tax_withheld": "4030.00",
+    "medicare_wages": "65000.00",
+    "medicare_tax_withheld": "942.50",
+    "state_wages": "65000.00",
+    "state_tax_withheld": "2600.00"
+  }
+}

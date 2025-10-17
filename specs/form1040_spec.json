@@ -1,0 +1,41 @@
+{
+  "pages": [
+    {
+      "page_number": 1,
+      "fields": [
+        {
+          "id": "topmostSubform[0].Page1[0].f1_04[0]",
+          "data_path": "$.taxpayer.first_name"
+        },
+        {
+          "id": "topmostSubform[0].Page1[0].f1_05[0]",
+          "data_path": "$.taxpayer.last_name"
+        },
+        {
+          "id": "topmostSubform[0].Page1[0].f1_06[0]",
+          "data_path": "$.taxpayer.ssn"
+        },
+        {
+          "id": "topmostSubform[0].Page1[0].Address_ReadOrder[0].f1_10[0]",
+          "data_path": "$.taxpayer.address.street"
+        },
+        {
+          "id": "topmostSubform[0].Page1[0].Address_ReadOrder[0].f1_12[0]",
+          "data_path": "$.taxpayer.address.city"
+        },
+        {
+          "id": "topmostSubform[0].Page1[0].Address_ReadOrder[0].f1_13[0]",
+          "data_path": "$.taxpayer.address.state"
+        },
+        {
+          "id": "topmostSubform[0].Page1[0].Address_ReadOrder[0].f1_14[0]",
+          "data_path": "$.taxpayer.address.zip"
+        },
+        {
+          "id": "topmostSubform[0].Page1[0].FilingStatus_ReadOrder[0].c1_3[0]",
+          "data_path": "$.filing_status_single"
+        }
+      ]
+    }
+  ]
+}

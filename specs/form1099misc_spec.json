@@ -1,0 +1,77 @@
+{
+  "pages": [
+    {
+      "page_number": 2,
+      "fields": [
+        { "id": "topmostSubform[0].CopyA[0].CopyHeader[0].c1_1[0]", "data_path": "$.status.is_void" },
+        { "id": "topmostSubform[0].CopyA[0].RightColumn[0].TagCorrectingSubform[0].c1_3[0]", "data_path": "$.status.is_corrected" },
+        { "id": "topmostSubform[0].CopyA[0].LeftColumn[0].f1_2[0]", "data_path": "$.payer.name_address" },
+        { "id": "topmostSubform[0].CopyA[0].LeftColumn[0].f1_4[0]", "data_path": "$.payer.tin" },
+        { "id": "topmostSubform[0].CopyA[0].LeftColumn[0].f1_5[0]", "data_path": "$.recipient.tin" },
+        { "id": "topmostSubform[0].CopyA[0].LeftColumn[0].f1_6[0]", "data_path": "$.recipient.name" },
+        { "id": "topmostSubform[0].CopyA[0].LeftColumn[0].f1_7[0]", "data_path": "$.recipient.address_street" },
+        { "id": "topmostSubform[0].CopyA[0].LeftColumn[0].f1_8[0]", "data_path": "$.recipient.address_city_state_zip" },
+        { "id": "topmostSubform[0].CopyA[0].LeftColumn[0].c1_2[0]", "data_path": "$.recipient.has_2nd_tin_not" },
+        { "id": "topmostSubform[0].CopyA[0].RightColumn[0].f1_9[0]", "data_path": "$.income.rents" },
+        { "id": "topmostSubform[0].CopyA[0].RightColumn[0].f1_10[0]", "data_path": "$.income.royalties" },
+        { "id": "topmostSubform[0].CopyA[0].RightColumn[0].f1_11[0]", "data_path": "$.income.other_income" },
+        { "id": "topmostSubform[0].CopyA[0].RightColumn[0].f1_12[0]", "data_path": "$.tax_info.federal_tax_withheld" },
+        { "id": "topmostSubform[0].CopyA[0].RightColumn[0].c1_4[0]", "data_path": "$.filing_info.is_fatca" }
+      ]
+    },
+    {
+      "page_number": 3,
+      "fields": [
+        { "id": "topmostSubform[0].Copy1[0].CopyHeader[0].c2_1[0]", "data_path": "$.status.is_void" },
+        { "id": "topmostSubform[0].Copy1[0].RightColumn[0].TagCorrectingSubform[0].c2_3[0]", "data_path": "$.status.is_corrected" },
+        { "id": "topmostSubform[0].Copy1[0].LeftColumn[0].f2_2[0]", "data_path": "$.payer.name_address" },
+        { "id": "topmostSubform[0].Copy1[0].LeftColumn[0].f2_3[0]", "data_path": "$.payer.tin" },
+        { "id": "topmostSubform[0].Copy1[0].LeftColumn[0].f2_4[0]", "data_path": "$.recipient.tin" },
+        { "id": "topmostSubform[0].Copy1[0].LeftColumn[0].f2_5[0]", "data_path": "$.recipient.name" },
+        { "id": "topmostSubform[0].Copy1[0].LeftColumn[0].f2_6[0]", "data_path": "$.recipient.address_street" },
+        { "id": "topmostSubform[0].Copy1[0].LeftColumn[0].f2_7[0]", "data_path": "$.recipient.address_city_state_zip" },
+        { "id": "topmostSubform[0].Copy1[0].RightColumn[0].f2_9[0]", "data_path": "$.income.rents" },
+        { "id": "topmostSubform[0].Copy1[0].RightColumn[0].f2_10[0]", "data_path": "$.income.royalties" },
+        { "id": "topmostSubform[0].Copy1[0].RightColumn[0].f2_11[0]", "data_path": "$.income.other_income" },
+        { "id": "topmostSubform[0].Copy1[0].RightColumn[0].f2_12[0]", "data_path": "$.tax_info.federal_tax_withheld" },
+        { "id": "topmostSubform[0].Copy1[0].RightColumn[0].c2_4[0]", "data_path": "$.filing_info.is_fatca" }
+      ]
+    },
+    {
+      "page_number": 4,
+      "fields": [
+        { "id": "topmostSubform[0].CopyB[0].CopyHeader[0].c2_1[0]", "data_path": "$.status.is_void" },
+        { "id": "topmostSubform[0].CopyB[0].RightColumn[0].TagCorrectingSubform[0].c2_3[0]", "data_path": "$.status.is_corrected" },
+        { "id": "topmostSubform[0].CopyB[0].LeftColumn[0].f2_2[0]", "data_path": "$.payer.name_address" },
+        { "id": "topmostSubform[0].CopyB[0].LeftColumn[0].f2_3[0]", "data_path": "$.payer.tin" },
+        { "id": "topmostSubform[0].CopyB[0].LeftColumn[0].f2_4[0]", "data_path": "$.recipient.tin" },
+        { "id": "topmostSubform[0].CopyB[0].LeftColumn[0].f2_5[0]", "data_path": "$.recipient.name" },
+        { "id": "topmostSubform[0].CopyB[0].LeftColumn[0].f2_6[0]", "data_path": "$.recipient.address_street" },
+        { "id": "topmostSubform[0].CopyB[0].LeftColumn[0].f2_7[0]", "data_path": "$.recipient.address_city_state_zip" },
+        { "id": "topmostSubform[0].CopyB[0].RightColumn[0].f2_9[0]", "data_path": "$.income.rents" },
+        { "id": "topmostSubform[0].CopyB[0].RightColumn[0].f2_10[0]", "data_path": "$.income.royalties" },
+        { "id": "topmostSubform[0].CopyB[0].RightColumn[0].f2_11[0]", "data_path": "$.income.other_income" },
+        { "id": "topmostSubform[0].CopyB[0].RightColumn[0].f2_12[0]", "data_path": "$.tax_info.federal_tax_withheld" },
+        { "id": "topmostSubform[0].CopyB[0].RightColumn[0].c2_4[0]", "data_path": "$.filing_info.is_fatca" }
+      ]
+    },
+    {
+      "page_number": 6,
+      "fields": [
+        { "id": "topmostSubform[0].Copy2[0].CopyHeader[0].c2_1[0]", "data_path": "$.status.is_void" },
+        { "id": "topmostSubform[0].Copy2[0].RightColumn[0].TagCorrectingSubform[0].c2_3[0]", "data_path": "$.status.is_corrected" },
+        { "id": "topmostSubform[0].Copy2[0].LeftColumn[0].f2_2[0]", "data_path": "$.payer.name_address" },
+        { "id": "topmostSubform[0].Copy2[0].LeftColumn[0].f2_3[0]", "data_path": "$.payer.tin" },
+        { "id": "topmostSubform[0].Copy2[0].LeftColumn[0].f2_4[0]", "data_path": "$.recipient.tin" },
+        { "id": "topmostSubform[0].Copy2[0].LeftColumn[0].f2_5[0]", "data_path": "$.recipient.name" },
+        { "id": "topmostSubform[0].Copy2[0].LeftColumn[0].f2_6[0]", "data_path": "$.recipient.address_street" },
+        { "id": "topmostSubform[0].Copy2[0].LeftColumn[0].f2_7[0]", "data_path": "$.recipient.address_city_state_zip" },
+        { "id": "topmostSubform[0].Copy2[0].RightColumn[0].f2_9[0]", "data_path": "$.income.rents" },
+        { "id": "topmostSubform[0].Copy2[0].RightColumn[0].f2_10[0]", "data_path": "$.income.royalties" },
+        { "id": "topmostSubform[0].Copy2[0].RightColumn[0].f2_11[0]", "data_path": "$.income.other_income" },
+        { "id": "topmostSubform[0].Copy2[0].RightColumn[0].f2_12[0]", "data_path": "$.tax_info.federal_tax_withheld" },
+        { "id": "topmostSubform[0].Copy2[0].RightColumn[0].c2_4[0]", "data_path": "$.filing_info.is_fatca" }
+      ]
+    }
+  ]
+}

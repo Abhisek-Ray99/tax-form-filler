@@ -1,0 +1,28 @@
+{
+  "payer": {
+    "name_address": "CREATIVE SOLUTIONS LLC\n789 CLIENT AVE\nWORKVILLE, WV 67890",
+    "tin": "98-7654321"
+  },
+  "recipient": {
+    "tin": "987-65-4321",
+    "name": "JANE R. SMITH",
+    "address_street": "101 FREELANCER WAY",
+    "address_city_state_zip": "HOMETOWN, HT 54321",
+    "has_2nd_tin_not": false
+  },
+  "income": {
+    "rents": "1200.00",
+    "royalties": "550.75",
+    "other_income": "250.00"
+  },
+  "tax_info": {
+    "federal_tax_withheld": "0.00"
+  },
+  "filing_info": {
+    "is_fatca": true
+  },
+  "status": {
+    "is_void": false,
+    "is_corrected": true
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "pages": [
+    {
+      "page_number": 3,
+      "fields": [
+        {
+          "id": "topmostSubform[0].Copy1[0].BoxA_ReadOrder[0].f2_01[0]",
+          "data_path": "$.employee.ssn"
+        },
+        {
+          "id": "topmostSubform[0].Copy1[0].Col_Left[0].f2_02[0]",
+          "data_path": "$.employer.ein"
+        },
+        {
+          "id": "topmostSubform[0].Copy1[0].Col_Left[0].f2_03[0]",
+          "data_path": "$.employer.name"
+        },
+        {
+          "id": "topmostSubform[0].Copy1[0].Col_Left[0].f2_04[0]",
+          "data_path": "$.employer.address"
+        },
+        {
+          "id": "topmostSubform[0].Copy1[0].Col_Left[0].FirstName_ReadOrder[0].f2_05[0]",
+          "data_path": "$.employee.name"
+        },
+        {
+          "id": "topmostSubform[0].Copy1[0].Col_Left[0].f2_08[0]",
+          "data_path": "$.employee.address"
+        },
+        {
+          "id": "topmostSubform[0].Copy1[0].Col_Right[0].Box1_ReadOrder[0].f2_09[0]",
+          "data_path": "$.tax_info.wages"
+        },
+        {
+          "id": "topmostSubform[0].Copy1[0].Col_Right[0].f2_10[0]",
+          "data_path": "$.tax_info.federal_tax_withheld"
+        },
+        {
+          "id": "topmostSubform[0].Copy1[0].Col_Right[0].Box3_ReadOrder[0].f2_11[0]",
+          "data_path": "$.tax_info.ss_wages"
+        },
+        {
+          "id": "topmostSubform[0].Copy1[0].Col_Right[0].f2_12[0]",
+          "data_path": "$.tax_info.ss_tax_withheld"
+        },
+        {
+          "id": "topmostSubform[0].Copy1[0].Col_Right[0].Box5_ReadOrder[0].f2_13[0]",
+          "data_path": "$.tax_info.medicare_wages"
+        },
+        {
+          "id": "topmostSubform[0].Copy1[0].Col_Right[0].f2_14[0]",
+          "data_path": "$.tax_info.medicare_tax_withheld"
+        },
+        {
+          "id": "topmostSubform[0].Copy1[0].Boxes15_ReadOrder[0].f2_30[0]",
+          "data_path": "$.employer.state_id"
+        },
+        {
+          "id": "topmostSubform[0].Copy1[0].Box16_ReadOrder[0].f2_33[0]",
+          "data_path": "$.tax_info.state_wages"
+        },
+        {
+          "id": "topmostSubform[0].Copy1[0].Box17_ReadOrder[0].f2_35[0]",
+          "data_path": "$.tax_info.state_tax_withheld"
+        }
+      ]
+    }
+  ]
+}
